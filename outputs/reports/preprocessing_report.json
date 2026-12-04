@@ -1,0 +1,51 @@
+{
+  "heart": {
+    "file": "data\\processed\\heart_processed.csv",
+    "rows": 303,
+    "columns": 14,
+    "duplicates_removed": 0,
+    "missing_values": {
+      "ca": 4,
+      "thal": 2
+    },
+    "target_counts": {
+      "0": 164,
+      "1": 139
+    }
+  },
+  "diabetes": {
+    "file": "data\\processed\\diabetes_processed.csv",
+    "rows": 768,
+    "columns": 9,
+    "duplicates_removed": 0,
+    "implausible_zeros_converted_to_nan": {
+      "Glucose": 5,
+      "BloodPressure": 35,
+      "SkinThickness": 227,
+      "Insulin": 374,
+      "BMI": 11
+    },
+    "missing_values": {
+      "Glucose": 5,
+      "BloodPressure": 35,
+      "SkinThickness": 227,
+      "Insulin": 374,
+      "BMI": 11
+    },
+    "target_counts": {
+      "0": 500,
+      "1": 268
+    }
+  },
+  "breast_cancer": {
+    "file": "data\\processed\\breast_cancer_processed.csv",
+    "rows": 569,
+    "columns": 31,
+    "duplicates_removed": 0,
+    "missing_values": {},
+    "target_counts": {
+      "0": 357,
+      "1": 212
+    }
+  }
+}

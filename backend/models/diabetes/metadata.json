@@ -1,0 +1,190 @@
+{
+  "disease": "diabetes",
+  "display_name": "Diabetes",
+  "selected_model": "Decision Tree",
+  "selection_criterion": "Composite Medical Score = 0.40*Recall + 0.35*ROC_AUC + 0.25*F1",
+  "trained_at": "2026-12-03T00:27:29.999806+00:00",
+  "dataset_rows": 768,
+  "train_rows": 614,
+  "test_rows": 154,
+  "feature_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "numeric_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "categorical_columns": [],
+  "positive_label": "Diabetes Likely",
+  "negative_label": "No Diabetes Likely",
+  "best_metrics": {
+    "accuracy": 0.7597,
+    "precision": 0.6393,
+    "recall": 0.7222,
+    "f1_score": 0.6783,
+    "roc_auc": 0.7622,
+    "false_negative_rate": 0.2778,
+    "cv_roc_auc": 0.7706,
+    "confusion_matrix": [
+      [
+        78,
+        22
+      ],
+      [
+        15,
+        39
+      ]
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "Glucose",
+      "importance": 0.5729
+    },
+    {
+      "feature": "BMI",
+      "importance": 0.2009
+    },
+    {
+      "feature": "Age",
+      "importance": 0.112
+    },
+    {
+      "feature": "Insulin",
+      "importance": 0.037
+    },
+    {
+      "feature": "DiabetesPedigreeFunction",
+      "importance": 0.0339
+    },
+    {
+      "feature": "BloodPressure",
+      "importance": 0.031
+    },
+    {
+      "feature": "SkinThickness",
+      "importance": 0.0124
+    },
+    {
+      "feature": "Pregnancies",
+      "importance": 0.0
+    }
+  ],
+  "shap_summary": {
+    "method": "SHAP",
+    "available": true,
+    "top_features": [
+      {
+        "feature": "Glucose",
+        "mean_abs_shap": 0.4804
+      },
+      {
+        "feature": "BMI",
+        "mean_abs_shap": 0.2139
+      },
+      {
+        "feature": "Age",
+        "mean_abs_shap": 0.1799
+      },
+      {
+        "feature": "DiabetesPedigreeFunction",
+        "mean_abs_shap": 0.0536
+      },
+      {
+        "feature": "BloodPressure",
+        "mean_abs_shap": 0.0338
+      },
+      {
+        "feature": "Insulin",
+        "mean_abs_shap": 0.0317
+      },
+      {
+        "feature": "SkinThickness",
+        "mean_abs_shap": 0.0067
+      },
+      {
+        "feature": "Pregnancies",
+        "mean_abs_shap": 0.0
+      }
+    ]
+  },
+  "feature_stats": {
+    "Pregnancies": {
+      "type": "numeric",
+      "median": 3.0,
+      "mean": 3.8192,
+      "std": 3.3141,
+      "min": 0.0,
+      "max": 17.0
+    },
+    "Glucose": {
+      "type": "numeric",
+      "median": 117.0,
+      "mean": 121.7016,
+      "std": 30.0998,
+      "min": 56.0,
+      "max": 199.0
+    },
+    "BloodPressure": {
+      "type": "numeric",
+      "median": 72.0,
+      "mean": 72.1455,
+      "std": 12.5121,
+      "min": 24.0,
+      "max": 122.0
+    },
+    "SkinThickness": {
+      "type": "numeric",
+      "median": 29.0,
+      "mean": 29.0592,
+      "std": 10.5192,
+      "min": 7.0,
+      "max": 99.0
+    },
+    "Insulin": {
+      "type": "numeric",
+      "median": 125.0,
+      "mean": 149.0772,
+      "std": 107.2347,
+      "min": 15.0,
+      "max": 744.0
+    },
+    "BMI": {
+      "type": "numeric",
+      "median": 32.4,
+      "mean": 32.4489,
+      "std": 6.8748,
+      "min": 18.2,
+      "max": 67.1
+    },
+    "DiabetesPedigreeFunction": {
+      "type": "numeric",
+      "median": 0.3825,
+      "mean": 0.4774,
+      "std": 0.3303,
+      "min": 0.084,
+      "max": 2.329
+    },
+    "Age": {
+      "type": "numeric",
+      "median": 29.0,
+      "mean": 33.3664,
+      "std": 11.8334,
+      "min": 21.0,
+      "max": 81.0
+    }
+  }
+}

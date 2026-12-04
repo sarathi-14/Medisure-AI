@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-12-03T00:22:40.399604+00:00",
+  "sources": {
+    "heart": {
+      "name": "UCI Heart Disease (Cleveland)",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data",
+      "info_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+      "license": "CC BY 4.0",
+      "attribution": "Detrano, R., Janosi, A., Steinbrunn, W., Pfisterer, M., Schmid, J., Sandhu, S., Guppy, K., Lee, S., & Froelicher, V. (1988). Cleveland Clinic Foundation / UCI ML Repository.",
+      "raw_file": "heart_cleveland_raw.csv"
+    },
+    "diabetes": {
+      "name": "Pima Indians Diabetes Dataset",
+      "url": "https://raw.githubusercontent.com/jbrownlee/Datasets/master/pima-indians-diabetes.data.csv",
+      "fallback_url": "https://www.openml.org/data/get_csv/37/dataset_37_diabetes.arff",
+      "info_url": "https://www.openml.org/d/37",
+      "license": "Public Domain / CC0 (NIDDK)",
+      "attribution": "Smith, J.W., Everhart, J.E., Dickson, W.C., Knowler, W.C., & Johannes, R.S. (1988). Using the ADAP learning algorithm to forecast the onset of diabetes mellitus. National Institute of Diabetes and Digestive and Kidney Diseases.",
+      "raw_file": "pima_diabetes_raw.csv"
+    },
+    "breast_cancer": {
+      "name": "UCI Breast Cancer Wisconsin (Diagnostic)",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wdbc.data",
+      "info_url": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+      "license": "CC BY 4.0",
+      "attribution": "Wolberg, W., Mangasarian, O., Street, N., & Street, W. (1995). Breast Cancer Wisconsin (Diagnostic). UCI Machine Learning Repository.",
+      "raw_file": "wdbc_breast_cancer_raw.csv"
+    }
+  },
+  "audits": {
+    "heart": {
+      "dataset": "Heart Disease (Cleveland)",
+      "rows": 303,
+      "columns": 14,
+      "column_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal",
+        "target"
+      ],
+      "missing_values_per_col": {
+        "ca": 4,
+        "thal": 2
+      },
+      "total_missing_cells": 6,
+      "duplicate_rows": 0,
+      "implausible_zeros": {},
+      "target_distribution": {
+        "0": 164,
+        "1": 55,
+        "2": 36,
+        "3": 35,
+        "4": 13
+      }
+    },
+    "diabetes": {
+      "dataset": "Pima Indians Diabetes",
+      "rows": 768,
+      "columns": 9,
+      "column_names": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age",
+        "Outcome"
+      ],
+      "missing_values_per_col": {},
+      "total_missing_cells": 0,
+      "duplicate_rows": 0,
+      "implausible_zeros": {
+        "Glucose": 5,
+        "BloodPressure": 35,
+        "SkinThickness": 227,
+        "Insulin": 374,
+        "BMI": 11
+      },
+      "target_distribution": {
+        "0": 500,
+        "1": 268
+      }
+    },
+    "breast_cancer": {
+      "dataset": "Breast Cancer Wisconsin (Diagnostic)",
+      "rows": 569,
+      "columns": 32,
+      "column_names": [
+        "id",
+        "diagnosis",
+        "radius_mean",
+        "texture_mean",
+        "perimeter_mean",
+        "area_mean",
+        "smoothness_mean",
+        "compactness_mean",
+        "concavity_mean",
+        "concave_points_mean",
+        "symmetry_mean",
+        "fractal_dimension_mean",
+        "radius_se",
+        "texture_se",
+        "perimeter_se",
+        "area_se",
+        "smoothness_se",
+        "compactness_se",
+        "concavity_se",
+        "concave_points_se",
+        "symmetry_se",
+        "fractal_dimension_se",
+        "radius_worst",
+        "texture_worst",
+        "perimeter_worst",
+        "area_worst",
+        "smoothness_worst",
+        "compactness_worst",
+        "concavity_worst",
+        "concave_points_worst",
+        "symmetry_worst",
+        "fractal_dimension_worst"
+      ],
+      "missing_values_per_col": {},
+      "total_missing_cells": 0,
+      "duplicate_rows": 0,
+      "implausible_zeros": {},
+      "target_distribution": {
+        "B": 357,
+        "M": 212
+      }
+    }
+  }
+}

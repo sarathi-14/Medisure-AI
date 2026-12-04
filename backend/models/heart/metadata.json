@@ -1,0 +1,237 @@
+{
+  "disease": "heart",
+  "display_name": "Heart Disease",
+  "selected_model": "Random Forest",
+  "selection_criterion": "Composite Medical Score = 0.40*Recall + 0.35*ROC_AUC + 0.25*F1",
+  "trained_at": "2026-12-03T00:26:29.549380+00:00",
+  "dataset_rows": 303,
+  "train_rows": 242,
+  "test_rows": 61,
+  "feature_columns": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "numeric_columns": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak"
+  ],
+  "categorical_columns": [
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "positive_label": "Heart Disease Present",
+  "negative_label": "No Heart Disease",
+  "best_metrics": {
+    "accuracy": 0.9016,
+    "precision": 0.8438,
+    "recall": 0.9643,
+    "f1_score": 0.9,
+    "roc_auc": 0.9535,
+    "false_negative_rate": 0.0357,
+    "cv_roc_auc": 0.9021,
+    "confusion_matrix": [
+      [
+        28,
+        5
+      ],
+      [
+        1,
+        27
+      ]
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "thal",
+      "importance": 0.1991
+    },
+    {
+      "feature": "ca",
+      "importance": 0.1285
+    },
+    {
+      "feature": "cp",
+      "importance": 0.1184
+    },
+    {
+      "feature": "exang",
+      "importance": 0.0838
+    },
+    {
+      "feature": "thalach",
+      "importance": 0.0765
+    },
+    {
+      "feature": "slope",
+      "importance": 0.0708
+    },
+    {
+      "feature": "oldpeak",
+      "importance": 0.0677
+    },
+    {
+      "feature": "chol",
+      "importance": 0.0629
+    },
+    {
+      "feature": "age",
+      "importance": 0.0564
+    },
+    {
+      "feature": "trestbps",
+      "importance": 0.0539
+    },
+    {
+      "feature": "sex",
+      "importance": 0.0497
+    },
+    {
+      "feature": "restecg",
+      "importance": 0.0227
+    },
+    {
+      "feature": "fbs",
+      "importance": 0.0097
+    }
+  ],
+  "shap_summary": {
+    "method": "SHAP",
+    "available": true,
+    "top_features": [
+      {
+        "feature": "thal",
+        "mean_abs_shap": 0.2103
+      },
+      {
+        "feature": "ca",
+        "mean_abs_shap": 0.1758
+      },
+      {
+        "feature": "cp",
+        "mean_abs_shap": 0.1491
+      },
+      {
+        "feature": "exang",
+        "mean_abs_shap": 0.0885
+      },
+      {
+        "feature": "slope",
+        "mean_abs_shap": 0.0877
+      },
+      {
+        "feature": "sex",
+        "mean_abs_shap": 0.074
+      },
+      {
+        "feature": "thalach",
+        "mean_abs_shap": 0.05
+      },
+      {
+        "feature": "oldpeak",
+        "mean_abs_shap": 0.0441
+      },
+      {
+        "feature": "age",
+        "mean_abs_shap": 0.0381
+      },
+      {
+        "feature": "chol",
+        "mean_abs_shap": 0.0305
+      }
+    ]
+  },
+  "feature_stats": {
+    "age": {
+      "type": "numeric",
+      "median": 56.0,
+      "mean": 54.5496,
+      "std": 8.997,
+      "min": 29.0,
+      "max": 77.0
+    },
+    "sex": {
+      "type": "categorical",
+      "default": 1.0
+    },
+    "cp": {
+      "type": "categorical",
+      "default": 4.0
+    },
+    "trestbps": {
+      "type": "numeric",
+      "median": 130.0,
+      "mean": 130.9587,
+      "std": 17.6226,
+      "min": 94.0,
+      "max": 200.0
+    },
+    "chol": {
+      "type": "numeric",
+      "median": 244.5,
+      "mean": 249.8388,
+      "std": 52.8469,
+      "min": 126.0,
+      "max": 564.0
+    },
+    "fbs": {
+      "type": "categorical",
+      "default": 0.0
+    },
+    "restecg": {
+      "type": "categorical",
+      "default": 0.0
+    },
+    "thalach": {
+      "type": "numeric",
+      "median": 153.5,
+      "mean": 149.9628,
+      "std": 22.6864,
+      "min": 71.0,
+      "max": 202.0
+    },
+    "exang": {
+      "type": "categorical",
+      "default": 0.0
+    },
+    "oldpeak": {
+      "type": "numeric",
+      "median": 0.8,
+      "mean": 0.9992,
+      "std": 1.1229,
+      "min": 0.0,
+      "max": 6.2
+    },
+    "slope": {
+      "type": "categorical",
+      "default": 1.0
+    },
+    "ca": {
+      "type": "categorical",
+      "default": 0.0
+    },
+    "thal": {
+      "type": "categorical",
+      "default": 3.0
+    }
+  }
+}
